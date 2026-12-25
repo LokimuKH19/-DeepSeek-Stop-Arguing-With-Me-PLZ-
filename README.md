@@ -119,10 +119,12 @@ This **behavioral instruction skill** leaves model weights and training unchange
 
 The skill preserves direct factual corrections, legitimate disagreement, safety boundaries, and explicitly requested adversarial review. It is intended to improve cooperative exchanges while maintaining intellectual rigor.
 
+After several months coping with Codex (GPT series), DSH (Deepseek series) and Qwen, I could say this skill, to some extent, is quite useful. (But I'm not sure if it's placebo effect)
+
 ## Contributing
 
 Reports and pull requests are welcome, especially reproducible before/after conversations, prompt sets, and evaluations across different models and languages. When sharing transcripts, remove private information and clarify the model/version and settings used.
 
 ## License
 
-A license has not yet been selected. Add a `LICENSE` file before publishing if you want to specify reuse and contribution terms.
+MITNC-1.1 is adopted
